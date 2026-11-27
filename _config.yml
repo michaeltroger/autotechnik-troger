@@ -3,6 +3,11 @@ description: Auto-Ersatzteile in Unterlamm-Bad Loipersdorf
 lang: de-AT
 url: https://www.autotechnik-troger.at
 baseurl: ""
+logo: /assets/images/autotechnik-logo.jpg
+social:
+  name: Autotechnik Ing. Paul Troger
+  links:
+    - https://www.facebook.com/AutotechnikTroger/
 theme: jekyll-theme-architect
 show_downloads: false
 
@@ -22,3 +27,4 @@ defaults:
       path: ""
     values:
       layout: default
+      image: /assets/images/autotechnik-logo.jpg

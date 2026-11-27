@@ -2,17 +2,39 @@
 <html lang="{{ site.lang | default: 'en-US' }}">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% seo %}
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    {% if page.url == '/' %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoPartsStore",
+        "name": "Autotechnik Ing. Paul Troger",
+        "url": {{ '/' | absolute_url | jsonify }},
+        "logo": {{ site.logo | absolute_url | jsonify }},
+        "image": {{ site.logo | absolute_url | jsonify }},
+        "telephone": "+43 650 8764376",
+        "email": "info@autotechnik-troger.at",
+        "vatID": "ATU33176407",
+        "sameAs": ["https://www.facebook.com/AutotechnikTroger/"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Grankberg 189",
+          "postalCode": "8352",
+          "addressLocality": "Unterlamm",
+          "addressCountry": "AT"
+        }
+      }
+    </script>
+    {% endif %}
   </head>
   <body>
     <header>
       <div class="wrapper">
         <div class="site-logo">
           <a href="{{ '/' | relative_url }}">
-          <img src="{{ '/assets/images/header.png' | relative_url }}" alt="Autotechnik Troger">
+          <img src="{{ '/assets/images/header.png' | relative_url }}" alt="Autotechnik Troger" width="650" height="155">
           <p>{{ site.description }}</p>
         </a>
         </div>
@@ -45,12 +67,13 @@
     <div class="wrapper">
       <section>
         <div id="title">
-          <h1>{{ page.title | default: site.title }}</h1>
+          <h1>{{ page.heading | default: page.title | default: site.title }}</h1>
         </div>
         <div id="main-content">
           {{ content }}
         </div>
         <footer>
+          <p>Autotechnik Ing. Paul Troger · 8352 Unterlamm, Grankberg 189 · <a href="tel:+436508764376">+43 650 8764376</a></p>
           <p>
             <a href="{{ '/impressum/' | relative_url }}">Impressum</a> ·
             <a href="https://www.facebook.com/AutotechnikTroger/">Besuche uns auf Facebook!</a>

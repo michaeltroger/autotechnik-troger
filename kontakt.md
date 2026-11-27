@@ -1,5 +1,6 @@
 ---
 title: Kontakt / Anfrage
+description: "Kontaktieren Sie Autotechnik Ing. Paul Troger in Unterlamm: telefonisch unter +43 650 8764376 oder per E-Mail für Ihre Ersatzteilanfrage."
 permalink: /kontakt/
 ---
 

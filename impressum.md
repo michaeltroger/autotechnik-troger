@@ -1,5 +1,6 @@
 ---
 title: Impressum
+description: Impressum und Kontaktdaten von Autotechnik Ing. Paul Troger in 8352 Unterlamm, einschließlich Anschrift, Telefon und E-Mail.
 permalink: /impressum/
 ---
 
